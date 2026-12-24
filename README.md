@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (1209 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (1210 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-7eda3/
 
@@ -483,6 +483,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Concepción (Chile) vs Pilar (Argentina): Pilar (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-pilar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-pilar-ar> |
 | [Venta en Concepción (Chile) vs Ponta Delgada (Portugal): Ponta Delgada (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-ponta-delgada-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-ponta-delgada-pt> |
 | [Venta en Concepción (Chile) vs Port Moody (Canadá): Port Moody (Canadá) es 4,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-port-moody-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-port-moody-ca> |
+| [Venta en Concepción (Chile) vs Pucón (Chile): Pucón (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-vs-pucon.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-vs-pucon> |
 | [Venta en Concepción (Chile) vs Roquetas de Mar (España): Roquetas de Mar (España) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-roquetas-de-mar-es.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-roquetas-de-mar-es> |
 | [Venta en Concepción (Chile) vs Saint-Étienne (Francia): Concepción (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-saint-etienne-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-saint-etienne-fr> |
 | [Venta en Concepción (Chile) vs Salta (Argentina): Concepción (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-salta-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-salta-ar> |
