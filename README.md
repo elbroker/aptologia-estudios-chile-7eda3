@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (1052 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (1053 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-7eda3/
 
@@ -101,6 +101,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Algarrobo (Chile) vs Viseu (Portugal): Viseu (Portugal) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-algarrobo-cl-vs-viseu-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-algarrobo-cl-vs-viseu-pt> |
 | [Venta en Algarrobo (Chile) vs Viña del Mar (Chile): Viña del Mar (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-algarrobo-vs-vina-del-mar.html) | <https://www.aptologia.com/estudios/comparar-venta-algarrobo-vs-vina-del-mar> |
 | [Venta en Algarrobo (Chile) vs Zapopan (México): Zapopan (México) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-algarrobo-cl-vs-zapopan-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-algarrobo-cl-vs-zapopan-mx> |
+| [Venta en Antofagasta (Chile) vs Anvers (Bélgica): Anvers (Bélgica) es 2,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-anvers-be.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-anvers-be> |
 | [Venta en Antofagasta (Chile) vs Bahía Blanca (Argentina): Antofagasta (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-bahia-blanca-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-bahia-blanca-ar> |
 | [Venta en Antofagasta (Chile) vs Beja (Portugal): Beja (Portugal) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-beja-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-beja-pt> |
 | [Venta en Antofagasta (Chile) vs Bilbao (España): Bilbao (España) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-bilbao-es.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-bilbao-es> |
