@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (1051 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (1052 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-7eda3/
 
@@ -177,6 +177,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Antofagasta (Chile) vs Regina (Canadá): Regina (Canadá) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-regina-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-regina-ca> |
 | [Venta en Antofagasta (Chile) vs Rio Maior (Portugal): Rio Maior (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-rio-maior-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-rio-maior-pt> |
 | [Venta en Antofagasta (Chile) vs Rosario (Argentina): Antofagasta (Chile) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-rosario-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-rosario-ar> |
+| [Venta en Antofagasta (Chile) vs Royan (Francia): Royan (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-royan-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-royan-fr> |
 | [Venta en Antofagasta (Chile) vs Saint-Herblain (Francia): Saint-Herblain (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-saint-herblain-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-saint-herblain-fr> |
 | [Venta en Antofagasta (Chile) vs Salamanca (España): Salamanca (España) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-salamanca-es.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-salamanca-es> |
 | [Venta en Antofagasta (Chile) vs San Bernardo (Argentina): Antofagasta (Chile) es 3,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-antofagasta-cl-vs-san-bernardo-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-antofagasta-cl-vs-san-bernardo-ar> |
