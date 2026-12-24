@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (1544 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (1545 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-7eda3/
 
@@ -1467,6 +1467,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Santiago (Chile) vs Victoria (Canadá): Victoria (Canadá) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-santiago-cl-vs-victoria-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-santiago-cl-vs-victoria-ca> |
 | [Venta en Santiago (Chile) vs Vieira do Minho (Portugal): Vieira do Minho (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-santiago-cl-vs-vieira-do-minho-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-santiago-cl-vs-vieira-do-minho-pt> |
 | [Venta en Santiago (Chile) vs Vigo (España): Vigo (España) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-santiago-cl-vs-vigo-es.html) | <https://www.aptologia.com/estudios/comparar-venta-santiago-cl-vs-vigo-es> |
+| [Venta en Santiago (Chile) vs Vila Nova de Cerveira (Portugal): Vila Nova de Cerveira (Portugal) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-santiago-cl-vs-vila-nova-de-cerveira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-santiago-cl-vs-vila-nova-de-cerveira-pt> |
 | [Venta en Santiago (Chile) vs Villa Alemana (Chile): Santiago (Chile) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-santiago-vs-villa-alemana.html) | <https://www.aptologia.com/estudios/comparar-venta-santiago-vs-villa-alemana> |
 | [Venta en Santiago (Chile) vs Vitoria - Gasteiz (España): Vitoria - Gasteiz (España) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-santiago-cl-vs-vitoria-gasteiz-es.html) | <https://www.aptologia.com/estudios/comparar-venta-santiago-cl-vs-vitoria-gasteiz-es> |
 | [Venta en Santiago (Chile) vs West Kelowna (Canadá): West Kelowna (Canadá) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-santiago-cl-vs-west-kelowna-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-santiago-cl-vs-west-kelowna-ca> |
