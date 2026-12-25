@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (1653 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (1654 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-7eda3/
 
@@ -873,6 +873,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Coquimbo (Chile) vs Imbituba (Brasil): Coquimbo (Chile) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-imbituba-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-imbituba-br> |
 | [Venta en Coquimbo (Chile) vs Itajaí (Brasil): Itajaí (Brasil) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-itajai-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-itajai-br> |
 | [Venta en Coquimbo (Chile) vs Itapema (Brasil): Itapema (Brasil) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-itapema-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-itapema-br> |
+| [Venta en Coquimbo (Chile) vs Ituzaingó (Argentina): Coquimbo (Chile) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-ituzaingo-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-ituzaingo-ar> |
 | [Venta en Coquimbo (Chile) vs Jaraguá do Sul (Brasil): Coquimbo (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-jaragua-do-sul-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-jaragua-do-sul-br> |
 | [Venta en Coquimbo (Chile) vs João Monlevade (Brasil): Coquimbo (Chile) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-joao-monlevade-br.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-joao-monlevade-br> |
 | [Venta en Coquimbo (Chile) vs Junín (Argentina): Coquimbo (Chile) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-junin-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-junin-ar> |
