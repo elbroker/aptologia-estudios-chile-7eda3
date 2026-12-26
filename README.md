@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (1878 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (1879 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-7eda3/
 
@@ -1004,6 +1004,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Coquimbo (Chile) vs La Matanza (Argentina): Coquimbo (Chile) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-la-matanza-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-la-matanza-ar> |
 | [Venta en Coquimbo (Chile) vs Lagoa (Algarve) (Portugal): Lagoa (Algarve) (Portugal) es 4,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-lagoa-algarve-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-lagoa-algarve-pt> |
 | [Venta en Coquimbo (Chile) vs Langley (Canadá): Langley (Canadá) es 3,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-langley-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-langley-ca> |
+| [Venta en Coquimbo (Chile) vs Lanús (Argentina): Coquimbo (Chile) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-lanus-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-lanus-ar> |
 | [Venta en Coquimbo (Chile) vs Las Palmas de Gran Canaria (España): Las Palmas de Gran Canaria (España) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-las-palmas-de-gran-canaria-es.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-las-palmas-de-gran-canaria-es> |
 | [Venta en Coquimbo (Chile) vs Le Cap d'Agde (Francia): Coquimbo (Chile) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-le-cap-d-agde-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-le-cap-d-agde-fr> |
 | [Venta en Coquimbo (Chile) vs Le Havre (Francia): Le Havre (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-coquimbo-cl-vs-le-havre-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-coquimbo-cl-vs-le-havre-fr> |
