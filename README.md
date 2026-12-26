@@ -1,4 +1,4 @@
-# Estudios de vivienda: Chile (2060 estudios abiertos de Aptología)
+# Estudios de vivienda: Chile (2061 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-chile-7eda3/
 
@@ -821,6 +821,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Concepción (Chile) vs Praia Grande (Brasil): Concepción (Chile) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-praia-grande-br.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-praia-grande-br> |
 | [Venta en Concepción (Chile) vs Presidente Perón (Argentina): Presidente Perón (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-presidente-peron-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-presidente-peron-ar> |
 | [Venta en Concepción (Chile) vs Pucón (Chile): Pucón (Chile) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-vs-pucon.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-vs-pucon> |
+| [Venta en Concepción (Chile) vs Punilla (Argentina): Concepción (Chile) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-punilla-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-punilla-ar> |
 | [Venta en Concepción (Chile) vs Quilpué (Chile): Concepción (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-vs-quilpue.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-vs-quilpue> |
 | [Venta en Concepción (Chile) vs Rio Grande (Brasil): Concepción (Chile) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-rio-grande-br.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-rio-grande-br> |
 | [Venta en Concepción (Chile) vs Rio Maior (Portugal): Rio Maior (Portugal) es 2,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-chile-7eda3/comparar-venta-concepcion-cl-vs-rio-maior-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-concepcion-cl-vs-rio-maior-pt> |
